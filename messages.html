@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HelpHub AI - Messages</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css">
+  </head>
+  <body>
+    <nav>
+      <div class="logo">
+        <div class="logo-icon">H</div>
+        HelpHub AI
+      </div>
+      <div class="nav-links">
+        <a href="./Dashboard.html">Dashboard</a>
+        <a href="./Explore.html">Explore</a>
+        <a href="#" class="active">Messages</a>
+      </div>
+    </nav>
+
+    <div class="container">
+      <div class="hero-banner">
+        <span>Interaction / Messaging</span>
+        <h1>Keep support moving through direct communication.</h1>
+        <p>
+          Basic messaging gives helpers and requesters a clear follow-up path
+          once a match happens.
+        </p>
+      </div>
+
+      <div class="message-grid">
+        <div class="card">
+          <span class="card-label">Conversation Stream</span>
+          <h2>Recent messages</h2>
+
+          <div class="chat-bubble">
+            <div class="chat-content">
+              <h4>Ayesha Khan → Sara Noor</h4>
+              <p>
+                I checked your portfolio request. Share the breakpoint
+                screenshots and I can suggest fixes.
+              </p>
+            </div>
+            <div class="chat-time">09:45<br />AM</div>
+          </div>
+
+          <div class="chat-bubble">
+            <div class="chat-content">
+              <h4>Hassan Ali → Ayesha Khan</h4>
+              <p>
+                Your event poster concept is solid. I would tighten the CTA and
+                reduce the background texture.
+              </p>
+            </div>
+            <div class="chat-time">11:10<br />AM</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="card-label">Send Message</span>
+          <h2>Start a conversation</h2>
+
+          <div class="form-group">
+            <label>To</label>
+            <select>
+              <option>Ayesha Khan</option>
+              <option>Sara Noor</option>
+              <option>Hassan Ali</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Message</label>
+            <textarea
+              placeholder="Share support details, ask for files, or suggest next steps."
+            ></textarea>
+          </div>
+
+          <button class="send-btn">Send</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

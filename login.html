@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HelpHub AI - Authentication</title>
+    <link rel="stylesheet" href="./css/auth.css" />
+  </head>
+  <body data-page="auth">
+    <header class="topbar">
+      <div class="container nav">
+        <a class="brand" href="./index.html">
+          <span class="brand-badge">H</span>
+          <span>HelpHub AI</span>
+        </a>
+        <nav class="nav-links">
+          <a href="./index.html">Home</a>
+          <a href="./explore.html">Explore</a>
+          <a href="./leaderboard.html">Leaderboard</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="auth-layout container">
+      <div class="auth-wrap">
+        <section class="auth-side fade-in">
+          <p class="eyebrow">Community access</p>
+          <h1>Enter the support network.</h1>
+          <p>
+            Choose a demo identity, set your role, and jump into a multi-page
+            product flow[cite: 16].
+          </p>
+          <ul>
+            <li>Role-based entry (Need Help, Can Help, or Both) [cite: 32]</li>
+            <li>Persistent demo session powered by LocalStorage [cite: 125]</li>
+          </ul>
+        </section>
+
+        <section class="auth-card fade-in">
+          <span class="section-kicker">Login / Signup</span>
+          <h2>Authenticate your community profile</h2>
+          <form id="authForm" class="stack">
+            <div class="field">
+              <label for="auth-user">Select demo user</label>
+              <select id="auth-user">
+                <option value="Ayesha Khan">Ayesha Khan</option>
+                <option value="Ali Hassan">Ali Hassan</option>
+                <option value="Sara Ahmed">Sara Ahmed</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="auth-role">Role selection</label>
+              <select id="auth-role">
+                <option value="Need Help">Need Help</option>
+                <option value="Can Help">Can Help</option>
+                <option value="Both" selected>Both</option>
+              </select>
+            </div>
+            <div class="auth-grid">
+              <div class="field">
+                <label>Email</label>
+                <input
+                  type="email"
+                  id="auth-email"
+                  value="community@helphub.ai"
+                  readonly
+                />
+              </div>
+              <div class="field">
+                <label>Password</label>
+                <input type="password" value="demo1234" readonly />
+              </div>
+            </div>
+            <button class="btn btn-primary" type="submit">
+              Continue to dashboard
+            </button>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <div id="notification-area"></div>
+
+    <script src="./js/auth.js"></script>
+  </body>
+</html>
